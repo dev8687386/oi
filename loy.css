@@ -1,0 +1,79 @@
+body{
+
+background-color: burlywood;
+
+text-align: center;
+
+margin: 60px;
+
+}
+
+div{
+display: flex;
+flex-direction: column;
+align-items: center;    
+    background-color: #faefc2;
+    border: 25px;
+    border-radius: 25px;
+    padding: 15px;
+    color:#f67704 ;
+    text-align: center;
+}
+
+div input {
+
+border: 2px ridge #f67704;
+border-radius: 20px;
+
+}
+
+div button{
+
+border: 2px ridge #f67704;
+border-radius: 20px;
+color: #faefc2;
+background-color: #f67704;
+margin: 3px;
+}
+
+div button:active {
+    background: aquamarine;
+
+}
+
+ table, td, tr, th{
+
+    border: 1px solid ;
+
+
+    border-collapse: collapse;
+    padding: 1px;
+
+}
+
+table{
+text-align: center;
+border-radius: 25px;
+padding: 12px;
+
+}
+
+table th{
+
+background-color: #f67704;
+color: aliceblue;
+
+}
+ 
+table td{
+
+background-color: #f67704;
+color: aliceblue;
+
+}
+
+.titulo{
+
+font-size: 30px;    
+
+}

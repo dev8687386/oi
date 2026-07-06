@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+<link rel="stylesheet" href="loy.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+        <div>
+        
+        <p class="titulo">CALCULADORA IMC</p>
+        
+        <label for="altura">altura</label>
+        
+        <input id="altura" type="number">
+        
+        <label for="peso">peso</label>
+        <input id="peso" type="number">
+        
+        
+        <button id="botao" onclick="botao()"> calcular </button>
+
+        <P id="texto">resultado</P>
+
+       <table> 
+        <tr>
+
+         
+            <th>IMC</th>
+            <th>CLASSIFICAÇÕES</th>
+
+        </tr>
+
+    
+            <td>menor do que 18,5 </td>
+            <td>abaixo do peso normal</td>
+        
+        <tr>
+           
+            <td>18,5 - 29,4</td>
+            <td>peso normal</td>
+        </tr>
+
+
+        <tr>
+           
+            <td>25,0 - 29,9</td>
+            <td>Ecxesso de peso</td>
+        </tr>
+
+        
+        <tr>
+            
+            <td>30,0 - 39,9</td>
+            <td>obesidade classe 1</td>
+        </tr>
+
+        
+        <tr>
+            
+            <td>35,0 - 39,9</td>
+            <td>obesidade classe 2</td>
+        </tr>
+
+        <tr>
+         
+            <td>maior ou igual a 40,0</td>
+            <td>obesidade classe 3</td>
+        </tr>
+
+     
+
+       </table>
+
+    </div>
+    <script src="file.js"></script>
+    </body>
+</html>
